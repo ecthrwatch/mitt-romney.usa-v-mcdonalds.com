@@ -1,1 +1,4 @@
 User-agent: *
+Allow: /
+
+Sitemap: https://mitt-romney.usa-v-mcdonalds.com/sitemap-index.xml
